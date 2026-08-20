@@ -11,6 +11,7 @@ _site
 # Private writing workspace
 _inbox/
 _drafts/
+/AGENTS.md
 
 # Local secrets and environment overrides
 .env
