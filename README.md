@@ -9,6 +9,8 @@ An English-language personal blog for sharing notes and lessons from studying, r
 3. 사실관계, 출처, 개인정보와 문장을 직접 검토합니다.
 4. 검토가 끝난 글을 `_posts/`로 옮겨 공개합니다.
 
+`_inbox/`와 `_drafts/`는 로컬 전용이며 Git에 추적되지 않습니다. 공개 가능한 최종 게시물과 재사용할 작업 규칙·템플릿만 저장소에 공유합니다.
+
 AI를 이용한 작성·편집 작업은 [`AGENTS.md`](AGENTS.md)를 따르며, 카테고리와 태그는 [`docs/content-taxonomy.md`](docs/content-taxonomy.md)를 기준으로 합니다.
 
 ## 로컬 실행

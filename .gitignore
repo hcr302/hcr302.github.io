@@ -8,6 +8,15 @@ Gemfile.lock
 .jekyll-metadata
 _site
 
+# Private writing workspace
+_inbox/
+_drafts/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
 # RubyGems
 *.gem
 
