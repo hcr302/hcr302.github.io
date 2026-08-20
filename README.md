@@ -1,39 +1,29 @@
-# Chirpy Starter
+# HCR Blog
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+An English-language personal blog for sharing notes and lessons from studying, research, and projects. It uses Jekyll with the Chirpy theme and is deployed through GitHub Pages.
 
-A minimal, ready-to-use template for creating a blog with the [**Chirpy**][chirpy] Jekyll theme. Get up and running in minutes with all critical files pre-configured.
+## 콘텐츠 작업 흐름
 
-## Why This Starter Exists
+1. 메모와 원자료를 `_inbox/`에 작성합니다.
+2. 공개 가능한 내용만 골라 `_drafts/`에서 글로 발전시킵니다.
+3. 사실관계, 출처, 개인정보와 문장을 직접 검토합니다.
+4. 검토가 끝난 글을 `_posts/`로 옮겨 공개합니다.
 
-When installing Chirpy through [RubyGems.org][gem], Jekyll can only read a subset of theme files (`_data`, `_layouts`, `_includes`, `_sass`, `assets`) and limited `_config.yml` options from the gem. As a result, users cannot enjoy the full out-of-the-box experience that Chirpy offers.
+AI를 이용한 작성·편집 작업은 [`AGENTS.md`](AGENTS.md)를 따르며, 카테고리와 태그는 [`docs/content-taxonomy.md`](docs/content-taxonomy.md)를 기준으로 합니다.
 
-To unlock all features, the following files must be present in your Jekyll site:
+## 로컬 실행
 
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
+Ruby와 Bundler가 설치된 환경에서 다음 명령을 실행합니다.
+
+```bash
+bundle install
+bash tools/run.sh
 ```
 
-This starter bundles those files from the latest **Chirpy** release along with a [CD][CD] workflow, so you can start writing immediately.
+프로덕션 빌드와 링크 검사는 다음 명령으로 수행합니다.
 
-## Usage
+```bash
+bash tools/test.sh
+```
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
-
-## Contributing
-
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
-
-## License
-
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+`main` 브랜치에 반영된 변경은 GitHub Actions의 검사를 거쳐 GitHub Pages에 배포됩니다.
