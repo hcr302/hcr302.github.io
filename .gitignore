@@ -12,6 +12,8 @@ _site
 _inbox/
 _drafts/
 /AGENTS.md
+/_templates/
+/docs/
 
 # Local secrets and environment overrides
 .env
